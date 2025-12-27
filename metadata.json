@@ -1,0 +1,7 @@
+{
+  "name": "Bumer - Conexões que Voltam",
+  "description": "Uma plataforma de conexões sociais com recursos únicos como o 'Baú' para silenciar contatos e exclusão automática de dados para privacidade.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
